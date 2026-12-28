@@ -16,8 +16,8 @@
 * [Веб-визитка проекта](docs/) — исходный код страницы для GitHub Pages.
 
 ## Пройденные курсы
-1. [<Название первого курса, например: Основы Git и GitHub>](certificates/course-1.pdf)
-2. [<Название второго курса, например: Системы контроля версий (GIT)>](certificates/course-2.pdf)
+1. [<Основы Git и GitHub>](certificates/course-1.pdf)
+2. [<Система контроля версий. Git/Gitlab>](certificates/course-2.pdf)
 
 ## Ссылка на сайт проекта (GitHub Pages)
 Проект опубликован по адресу: https://<ваш-никнейм>.github.io/git-lab-<фамилия>/
