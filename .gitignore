@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Скомпилированные файлы и архивы
+*.exe
+*.out
+*.zip
+*.rar
+*.7z
+
+# Временные файлы Microsoft Office
+~$*
