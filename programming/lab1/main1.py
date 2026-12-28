@@ -7,6 +7,7 @@ def f(x1, y1, x2 = 0.0, y2 = 0.0):
     d = math.sqrt((x2 - x1) ** 2 + (y2 - y1) **2)
     return d
 print(f(3, 4))
+print(f(0, 0, 5, 12))
     
 
 
