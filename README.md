@@ -17,7 +17,7 @@
 
 ## Пройденные курсы
 1. [<Основы Git и GitHub>](certificates/course-1.pdf)
-2. [<Система контроля версий. Git/Gitlab>](Основы%20Git%20и%20Github.pdf)
+2. [<Система контроля версий. Git/Gitlab>](certificates/course-2.png)
 
 ## Ссылка на сайт проекта (GitHub Pages)
 Проект опубликован по адресу: https://<ваш-никнейм>.github.io/git-lab-<фамилия>/
