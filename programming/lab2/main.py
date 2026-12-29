@@ -15,3 +15,8 @@ if q in files:
     print(f'Файл "{q}" найден. Его размер: {files[q]} КБ')
 else:
     print(f'Файла "{q}" в словаре нет.')
+
+n_f = {}
+for k, v in files.items():
+    n_f[v] = n_f.get(v, []) + [k]
+print('\n3. Новый словарь: ', n_f)
