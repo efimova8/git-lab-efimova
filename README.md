@@ -21,3 +21,4 @@
 
 ## Ссылка на сайт проекта (GitHub Pages)
 Проект опубликован по адресу: https://<ваш-никнейм>.github.io/git-lab-<фамилия>/
+<img width="1266" height="271" alt="Система контроля версий  GitGitlab" src="https://github.com/user-attachments/assets/fd4c768f-028e-4d60-8684-581870d177be" />
