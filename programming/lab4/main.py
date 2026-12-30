@@ -33,3 +33,17 @@ def c(w):
 
 a = input('3) Введите слово для проверки: ')
 print(c(a))
+
+import random
+
+
+def f(n):
+    h = hex(n)
+    c = h[2:]
+    return c.upper()
+
+u = random.randint(1, 500)
+rrr = f(u)
+
+print(f'4) Случайное число: {u}')
+print(f'В 16 системе: {rrr}')
