@@ -19,3 +19,17 @@ v = 'два'
 
 rr = ff(t, v)
 print(f'2) Результат: {rr}')
+
+import keyword
+
+
+def c(w):
+    if not w:
+        return 'Ошибка: пустая строка'
+    elif keyword.iskeyword(w) or not w.isidentifier():
+        return f"Слово '{w}' не соответствует правилам."
+    else:
+        return f"Слово '{w}' прошло проверку"
+
+a = input('3) Введите слово для проверки: ')
+print(c(a))
