@@ -47,3 +47,17 @@ rrr = f(u)
 
 print(f'4) Случайное число: {u}')
 print(f'В 16 системе: {rrr}')
+
+
+e = input('Введите выражение типа d1-d2+d3: ')
+q = int(e[0])
+
+for i in range(1, len(e), 2):
+    w = e[i]
+    d = int(e[i+1])
+
+    if w == '+':
+        q += d
+    else:
+        q -= d
+print(f'5) Результат вычисления: {q}')
